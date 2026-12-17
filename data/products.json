@@ -1,0 +1,1682 @@
+[
+    {
+        "id": 1,
+        "name": "MacBook Pro 13\" 256GB Prata",
+        "brand": "Apple",
+        "category": "Informática",
+        "price": 899.0,
+        "description": "Apple MacBook Pro 13\" 256GB Prata em Informática."
+    },
+    {
+        "id": 2,
+        "name": "XPS 13 13\" 256GB Prata",
+        "brand": "Dell",
+        "category": "Informática",
+        "price": 799.0,
+        "description": "Dell XPS 13 13\" 256GB Prata em Informática."
+    },
+    {
+        "id": 3,
+        "name": "Spectre x360 13\" 256GB Prata",
+        "brand": "HP",
+        "category": "Informática",
+        "price": 999.0,
+        "description": "HP Spectre x360 13\" 256GB Prata em Informática."
+    },
+    {
+        "id": 4,
+        "name": "ThinkPad X1 Carbon 13\" 256GB Prata",
+        "brand": "Lenovo",
+        "category": "Informática",
+        "price": 1099.0,
+        "description": "Lenovo ThinkPad X1 Carbon 13\" 256GB Prata em Informática."
+    },
+    {
+        "id": 5,
+        "name": "ZenBook 14 13\" 256GB Prata",
+        "brand": "Asus",
+        "category": "Informática",
+        "price": 749.0,
+        "description": "Asus ZenBook 14 13\" 256GB Prata em Informática."
+    },
+    {
+        "id": 6,
+        "name": "Swift 3 13\" 256GB Prata",
+        "brand": "Acer",
+        "category": "Informática",
+        "price": 649.0,
+        "description": "Acer Swift 3 13\" 256GB Prata em Informática."
+    },
+    {
+        "id": 7,
+        "name": "Surface Laptop 4 13\" 256GB Prata",
+        "brand": "Microsoft",
+        "category": "Informática",
+        "price": 999.0,
+        "description": "Microsoft Surface Laptop 4 13\" 256GB Prata em Informática."
+    },
+    {
+        "id": 8,
+        "name": "MacBook Pro 14\" 512GB Cinza",
+        "brand": "Apple",
+        "category": "Informática",
+        "price": 899.0,
+        "description": "Apple MacBook Pro 14\" 512GB Cinza em Informática."
+    },
+    {
+        "id": 9,
+        "name": "XPS 13 14\" 512GB Cinza",
+        "brand": "Dell",
+        "category": "Informática",
+        "price": 799.0,
+        "description": "Dell XPS 13 14\" 512GB Cinza em Informática."
+    },
+    {
+        "id": 10,
+        "name": "Spectre x360 14\" 512GB Cinza",
+        "brand": "HP",
+        "category": "Informática",
+        "price": 999.0,
+        "description": "HP Spectre x360 14\" 512GB Cinza em Informática."
+    },
+    {
+        "id": 11,
+        "name": "ThinkPad X1 Carbon 14\" 512GB Cinza",
+        "brand": "Lenovo",
+        "category": "Informática",
+        "price": 1099.0,
+        "description": "Lenovo ThinkPad X1 Carbon 14\" 512GB Cinza em Informática."
+    },
+    {
+        "id": 12,
+        "name": "ZenBook 14 14\" 512GB Cinza",
+        "brand": "Asus",
+        "category": "Informática",
+        "price": 749.0,
+        "description": "Asus ZenBook 14 14\" 512GB Cinza em Informática."
+    },
+    {
+        "id": 13,
+        "name": "Swift 3 14\" 512GB Cinza",
+        "brand": "Acer",
+        "category": "Informática",
+        "price": 649.0,
+        "description": "Acer Swift 3 14\" 512GB Cinza em Informática."
+    },
+    {
+        "id": 14,
+        "name": "Surface Laptop 4 14\" 512GB Cinza",
+        "brand": "Microsoft",
+        "category": "Informática",
+        "price": 999.0,
+        "description": "Microsoft Surface Laptop 4 14\" 512GB Cinza em Informática."
+    },
+    {
+        "id": 15,
+        "name": "MacBook Pro 14\" 512GB Preto",
+        "brand": "Apple",
+        "category": "Informática",
+        "price": 899.0,
+        "description": "Apple MacBook Pro 14\" 512GB Preto em Informática."
+    },
+    {
+        "id": 16,
+        "name": "XPS 13 14\" 512GB Preto",
+        "brand": "Dell",
+        "category": "Informática",
+        "price": 799.0,
+        "description": "Dell XPS 13 14\" 512GB Preto em Informática."
+    },
+    {
+        "id": 17,
+        "name": "Spectre x360 14\" 512GB Preto",
+        "brand": "HP",
+        "category": "Informática",
+        "price": 999.0,
+        "description": "HP Spectre x360 14\" 512GB Preto em Informática."
+    },
+    {
+        "id": 18,
+        "name": "ThinkPad X1 Carbon 14\" 512GB Preto",
+        "brand": "Lenovo",
+        "category": "Informática",
+        "price": 1099.0,
+        "description": "Lenovo ThinkPad X1 Carbon 14\" 512GB Preto em Informática."
+    },
+    {
+        "id": 19,
+        "name": "ZenBook 14 14\" 512GB Preto",
+        "brand": "Asus",
+        "category": "Informática",
+        "price": 749.0,
+        "description": "Asus ZenBook 14 14\" 512GB Preto em Informática."
+    },
+    {
+        "id": 20,
+        "name": "Swift 3 14\" 512GB Preto",
+        "brand": "Acer",
+        "category": "Informática",
+        "price": 649.0,
+        "description": "Acer Swift 3 14\" 512GB Preto em Informática."
+    },
+    {
+        "id": 21,
+        "name": "Surface Laptop 4 14\" 512GB Preto",
+        "brand": "Microsoft",
+        "category": "Informática",
+        "price": 999.0,
+        "description": "Microsoft Surface Laptop 4 14\" 512GB Preto em Informática."
+    },
+    {
+        "id": 22,
+        "name": "MacBook Pro 15\" 1TB Prata",
+        "brand": "Apple",
+        "category": "Informática",
+        "price": 899.0,
+        "description": "Apple MacBook Pro 15\" 1TB Prata em Informática."
+    },
+    {
+        "id": 23,
+        "name": "XPS 13 15\" 1TB Prata",
+        "brand": "Dell",
+        "category": "Informática",
+        "price": 799.0,
+        "description": "Dell XPS 13 15\" 1TB Prata em Informática."
+    },
+    {
+        "id": 24,
+        "name": "Spectre x360 15\" 1TB Prata",
+        "brand": "HP",
+        "category": "Informática",
+        "price": 999.0,
+        "description": "HP Spectre x360 15\" 1TB Prata em Informática."
+    },
+    {
+        "id": 25,
+        "name": "ThinkPad X1 Carbon 15\" 1TB Prata",
+        "brand": "Lenovo",
+        "category": "Informática",
+        "price": 1099.0,
+        "description": "Lenovo ThinkPad X1 Carbon 15\" 1TB Prata em Informática."
+    },
+    {
+        "id": 26,
+        "name": "ZenBook 14 15\" 1TB Prata",
+        "brand": "Asus",
+        "category": "Informática",
+        "price": 749.0,
+        "description": "Asus ZenBook 14 15\" 1TB Prata em Informática."
+    },
+    {
+        "id": 27,
+        "name": "Swift 3 15\" 1TB Prata",
+        "brand": "Acer",
+        "category": "Informática",
+        "price": 649.0,
+        "description": "Acer Swift 3 15\" 1TB Prata em Informática."
+    },
+    {
+        "id": 28,
+        "name": "Surface Laptop 4 15\" 1TB Prata",
+        "brand": "Microsoft",
+        "category": "Informática",
+        "price": 999.0,
+        "description": "Microsoft Surface Laptop 4 15\" 1TB Prata em Informática."
+    },
+    {
+        "id": 29,
+        "name": "MacBook Pro 16\" 1TB Cinza",
+        "brand": "Apple",
+        "category": "Informática",
+        "price": 899.0,
+        "description": "Apple MacBook Pro 16\" 1TB Cinza em Informática."
+    },
+    {
+        "id": 30,
+        "name": "XPS 13 16\" 1TB Cinza",
+        "brand": "Dell",
+        "category": "Informática",
+        "price": 799.0,
+        "description": "Dell XPS 13 16\" 1TB Cinza em Informática."
+    },
+    {
+        "id": 31,
+        "name": "Spectre x360 16\" 1TB Cinza",
+        "brand": "HP",
+        "category": "Informática",
+        "price": 999.0,
+        "description": "HP Spectre x360 16\" 1TB Cinza em Informática."
+    },
+    {
+        "id": 32,
+        "name": "ThinkPad X1 Carbon 16\" 1TB Cinza",
+        "brand": "Lenovo",
+        "category": "Informática",
+        "price": 1099.0,
+        "description": "Lenovo ThinkPad X1 Carbon 16\" 1TB Cinza em Informática."
+    },
+    {
+        "id": 33,
+        "name": "ZenBook 14 16\" 1TB Cinza",
+        "brand": "Asus",
+        "category": "Informática",
+        "price": 749.0,
+        "description": "Asus ZenBook 14 16\" 1TB Cinza em Informática."
+    },
+    {
+        "id": 34,
+        "name": "Swift 3 16\" 1TB Cinza",
+        "brand": "Acer",
+        "category": "Informática",
+        "price": 649.0,
+        "description": "Acer Swift 3 16\" 1TB Cinza em Informática."
+    },
+    {
+        "id": 35,
+        "name": "Surface Laptop 4 16\" 1TB Cinza",
+        "brand": "Microsoft",
+        "category": "Informática",
+        "price": 999.0,
+        "description": "Microsoft Surface Laptop 4 16\" 1TB Cinza em Informática."
+    },
+    {
+        "id": 36,
+        "name": "iPhone 17 128GB Prata",
+        "brand": "Apple",
+        "category": "Telemóveis",
+        "price": 799.0,
+        "description": "Apple iPhone 17 128GB Prata em Telemóveis."
+    },
+    {
+        "id": 37,
+        "name": "Galaxy S21 128GB Prata",
+        "brand": "Samsung",
+        "category": "Telemóveis",
+        "price": 699.0,
+        "description": "Samsung Galaxy S21 128GB Prata em Telemóveis."
+    },
+    {
+        "id": 38,
+        "name": "Pixel 6 128GB Prata",
+        "brand": "Google",
+        "category": "Telemóveis",
+        "price": 599.0,
+        "description": "Google Pixel 6 128GB Prata em Telemóveis."
+    },
+    {
+        "id": 39,
+        "name": "9 Pro 128GB Prata",
+        "brand": "OnePlus",
+        "category": "Telemóveis",
+        "price": 969.0,
+        "description": "OnePlus 9 Pro 128GB Prata em Telemóveis."
+    },
+    {
+        "id": 40,
+        "name": "Mi 11 128GB Prata",
+        "brand": "Xiaomi",
+        "category": "Telemóveis",
+        "price": 749.0,
+        "description": "Xiaomi Mi 11 128GB Prata em Telemóveis."
+    },
+    {
+        "id": 41,
+        "name": "Find X3 Pro 128GB Prata",
+        "brand": "Oppo",
+        "category": "Telemóveis",
+        "price": 1149.0,
+        "description": "Oppo Find X3 Pro 128GB Prata em Telemóveis."
+    },
+    {
+        "id": 42,
+        "name": "Xperia 1 III 128GB Prata",
+        "brand": "Sony",
+        "category": "Telemóveis",
+        "price": 1299.0,
+        "description": "Sony Xperia 1 III 128GB Prata em Telemóveis."
+    },
+    {
+        "id": 43,
+        "name": "iPhone 17 256GB Cinza",
+        "brand": "Apple",
+        "category": "Telemóveis",
+        "price": 799.0,
+        "description": "Apple iPhone 17 256GB Cinza em Telemóveis."
+    },
+    {
+        "id": 44,
+        "name": "Galaxy S21 256GB Cinza",
+        "brand": "Samsung",
+        "category": "Telemóveis",
+        "price": 699.0,
+        "description": "Samsung Galaxy S21 256GB Cinza em Telemóveis."
+    },
+    {
+        "id": 45,
+        "name": "Pixel 6 256GB Cinza",
+        "brand": "Google",
+        "category": "Telemóveis",
+        "price": 599.0,
+        "description": "Google Pixel 6 256GB Cinza em Telemóveis."
+    },
+    {
+        "id": 46,
+        "name": "9 Pro 256GB Cinza",
+        "brand": "OnePlus",
+        "category": "Telemóveis",
+        "price": 969.0,
+        "description": "OnePlus 9 Pro 256GB Cinza em Telemóveis."
+    },
+    {
+        "id": 47,
+        "name": "Mi 11 256GB Cinza",
+        "brand": "Xiaomi",
+        "category": "Telemóveis",
+        "price": 749.0,
+        "description": "Xiaomi Mi 11 256GB Cinza em Telemóveis."
+    },
+    {
+        "id": 48,
+        "name": "Find X3 Pro 256GB Cinza",
+        "brand": "Oppo",
+        "category": "Telemóveis",
+        "price": 1149.0,
+        "description": "Oppo Find X3 Pro 256GB Cinza em Telemóveis."
+    },
+    {
+        "id": 49,
+        "name": "Xperia 1 III 256GB Cinza",
+        "brand": "Sony",
+        "category": "Telemóveis",
+        "price": 1299.0,
+        "description": "Sony Xperia 1 III 256GB Cinza em Telemóveis."
+    },
+    {
+        "id": 50,
+        "name": "iPhone 17 512GB Preto",
+        "brand": "Apple",
+        "category": "Telemóveis",
+        "price": 799.0,
+        "description": "Apple iPhone 17 512GB Preto em Telemóveis."
+    },
+    {
+        "id": 51,
+        "name": "Galaxy S21 512GB Preto",
+        "brand": "Samsung",
+        "category": "Telemóveis",
+        "price": 699.0,
+        "description": "Samsung Galaxy S21 512GB Preto em Telemóveis."
+    },
+    {
+        "id": 52,
+        "name": "Pixel 6 512GB Preto",
+        "brand": "Google",
+        "category": "Telemóveis",
+        "price": 599.0,
+        "description": "Google Pixel 6 512GB Preto em Telemóveis."
+    },
+    {
+        "id": 53,
+        "name": "9 Pro 512GB Preto",
+        "brand": "OnePlus",
+        "category": "Telemóveis",
+        "price": 969.0,
+        "description": "OnePlus 9 Pro 512GB Preto em Telemóveis."
+    },
+    {
+        "id": 54,
+        "name": "Mi 11 512GB Preto",
+        "brand": "Xiaomi",
+        "category": "Telemóveis",
+        "price": 749.0,
+        "description": "Xiaomi Mi 11 512GB Preto em Telemóveis."
+    },
+    {
+        "id": 55,
+        "name": "Find X3 Pro 512GB Preto",
+        "brand": "Oppo",
+        "category": "Telemóveis",
+        "price": 1149.0,
+        "description": "Oppo Find X3 Pro 512GB Preto em Telemóveis."
+    },
+    {
+        "id": 56,
+        "name": "Xperia 1 III 512GB Preto",
+        "brand": "Sony",
+        "category": "Telemóveis",
+        "price": 1299.0,
+        "description": "Sony Xperia 1 III 512GB Preto em Telemóveis."
+    },
+    {
+        "id": 57,
+        "name": "iPhone 17 1TB Laranja",
+        "brand": "Apple",
+        "category": "Telemóveis",
+        "price": 799.0,
+        "description": "Apple iPhone 17 1TB Laranja em Telemóveis."
+    },
+    {
+        "id": 58,
+        "name": "Galaxy S21 1TB Laranja",
+        "brand": "Samsung",
+        "category": "Telemóveis",
+        "price": 699.0,
+        "description": "Samsung Galaxy S21 1TB Laranja em Telemóveis."
+    },
+    {
+        "id": 59,
+        "name": "Pixel 6 1TB Laranja",
+        "brand": "Google",
+        "category": "Telemóveis",
+        "price": 599.0,
+        "description": "Google Pixel 6 1TB Laranja em Telemóveis."
+    },
+    {
+        "id": 60,
+        "name": "9 Pro 1TB Laranja",
+        "brand": "OnePlus",
+        "category": "Telemóveis",
+        "price": 969.0,
+        "description": "OnePlus 9 Pro 1TB Laranja em Telemóveis."
+    },
+    {
+        "id": 61,
+        "name": "Mi 11 1TB Laranja",
+        "brand": "Xiaomi",
+        "category": "Telemóveis",
+        "price": 749.0,
+        "description": "Xiaomi Mi 11 1TB Laranja em Telemóveis."
+    },
+    {
+        "id": 62,
+        "name": "Find X3 Pro 1TB Laranja",
+        "brand": "Oppo",
+        "category": "Telemóveis",
+        "price": 1149.0,
+        "description": "Oppo Find X3 Pro 1TB Laranja em Telemóveis."
+    },
+    {
+        "id": 63,
+        "name": "Xperia 1 III 1TB Laranja",
+        "brand": "Sony",
+        "category": "Telemóveis",
+        "price": 1299.0,
+        "description": "Sony Xperia 1 III 1TB Laranja em Telemóveis."
+    },
+    {
+        "id": 64,
+        "name": "iPhone 17 1TB Cinza",
+        "brand": "Apple",
+        "category": "Telemóveis",
+        "price": 799.0,
+        "description": "Apple iPhone 17 1TB Cinza em Telemóveis."
+    },
+    {
+        "id": 65,
+        "name": "Galaxy S21 1TB Cinza",
+        "brand": "Samsung",
+        "category": "Telemóveis",
+        "price": 699.0,
+        "description": "Samsung Galaxy S21 1TB Cinza em Telemóveis."
+    },
+    {
+        "id": 66,
+        "name": "Pixel 6 1TB Cinza",
+        "brand": "Google",
+        "category": "Telemóveis",
+        "price": 599.0,
+        "description": "Google Pixel 6 1TB Cinza em Telemóveis."
+    },
+    {
+        "id": 67,
+        "name": "9 Pro 1TB Cinza",
+        "brand": "OnePlus",
+        "category": "Telemóveis",
+        "price": 969.0,
+        "description": "OnePlus 9 Pro 1TB Cinza em Telemóveis."
+    },
+    {
+        "id": 68,
+        "name": "Mi 11 1TB Cinza",
+        "brand": "Xiaomi",
+        "category": "Telemóveis",
+        "price": 749.0,
+        "description": "Xiaomi Mi 11 1TB Cinza em Telemóveis."
+    },
+    {
+        "id": 69,
+        "name": "Find X3 Pro 1TB Cinza",
+        "brand": "Oppo",
+        "category": "Telemóveis",
+        "price": 1149.0,
+        "description": "Oppo Find X3 Pro 1TB Cinza em Telemóveis."
+    },
+    {
+        "id": 70,
+        "name": "Xperia 1 III 1TB Cinza",
+        "brand": "Sony",
+        "category": "Telemóveis",
+        "price": 1299.0,
+        "description": "Sony Xperia 1 III 1TB Cinza em Telemóveis."
+    },
+    {
+        "id": 71,
+        "name": "Corolla Sedan Prata",
+        "brand": "Toyota",
+        "category": "Veiculos",
+        "price": 20000.0,
+        "description": "Toyota Corolla Sedan Prata em Veiculos."
+    },
+    {
+        "id": 72,
+        "name": "Civic Sedan Prata",
+        "brand": "Honda",
+        "category": "Veiculos",
+        "price": 22000.0,
+        "description": "Honda Civic Sedan Prata em Veiculos."
+    },
+    {
+        "id": 73,
+        "name": "Mustang Sedan Prata",
+        "brand": "Ford",
+        "category": "Veiculos",
+        "price": 35000.0,
+        "description": "Ford Mustang Sedan Prata em Veiculos."
+    },
+    {
+        "id": 74,
+        "name": "Camaro Sedan Prata",
+        "brand": "Chevrolet",
+        "category": "Veiculos",
+        "price": 40000.0,
+        "description": "Chevrolet Camaro Sedan Prata em Veiculos."
+    },
+    {
+        "id": 75,
+        "name": "3 Series Sedan Prata",
+        "brand": "BMW",
+        "category": "Veiculos",
+        "price": 45000.0,
+        "description": "BMW 3 Series Sedan Prata em Veiculos."
+    },
+    {
+        "id": 76,
+        "name": "C-Class Sedan Prata",
+        "brand": "Mercedes-Benz",
+        "category": "Veiculos",
+        "price": 50000.0,
+        "description": "Mercedes-Benz C-Class Sedan Prata em Veiculos."
+    },
+    {
+        "id": 77,
+        "name": "A4 Sedan Prata",
+        "brand": "Audi",
+        "category": "Veiculos",
+        "price": 55000.0,
+        "description": "Audi A4 Sedan Prata em Veiculos."
+    },
+    {
+        "id": 78,
+        "name": "Corolla SUV Cinza",
+        "brand": "Toyota",
+        "category": "Veiculos",
+        "price": 20000.0,
+        "description": "Toyota Corolla SUV Cinza em Veiculos."
+    },
+    {
+        "id": 79,
+        "name": "Civic SUV Cinza",
+        "brand": "Honda",
+        "category": "Veiculos",
+        "price": 22000.0,
+        "description": "Honda Civic SUV Cinza em Veiculos."
+    },
+    {
+        "id": 80,
+        "name": "Mustang SUV Cinza",
+        "brand": "Ford",
+        "category": "Veiculos",
+        "price": 35000.0,
+        "description": "Ford Mustang SUV Cinza em Veiculos."
+    },
+    {
+        "id": 81,
+        "name": "Camaro SUV Cinza",
+        "brand": "Chevrolet",
+        "category": "Veiculos",
+        "price": 40000.0,
+        "description": "Chevrolet Camaro SUV Cinza em Veiculos."
+    },
+    {
+        "id": 82,
+        "name": "3 Series SUV Cinza",
+        "brand": "BMW",
+        "category": "Veiculos",
+        "price": 45000.0,
+        "description": "BMW 3 Series SUV Cinza em Veiculos."
+    },
+    {
+        "id": 83,
+        "name": "C-Class SUV Cinza",
+        "brand": "Mercedes-Benz",
+        "category": "Veiculos",
+        "price": 50000.0,
+        "description": "Mercedes-Benz C-Class SUV Cinza em Veiculos."
+    },
+    {
+        "id": 84,
+        "name": "A4 SUV Cinza",
+        "brand": "Audi",
+        "category": "Veiculos",
+        "price": 55000.0,
+        "description": "Audi A4 SUV Cinza em Veiculos."
+    },
+    {
+        "id": 85,
+        "name": "Corolla Hatchback Preto",
+        "brand": "Toyota",
+        "category": "Veiculos",
+        "price": 20000.0,
+        "description": "Toyota Corolla Hatchback Preto em Veiculos."
+    },
+    {
+        "id": 86,
+        "name": "Civic Hatchback Preto",
+        "brand": "Honda",
+        "category": "Veiculos",
+        "price": 22000.0,
+        "description": "Honda Civic Hatchback Preto em Veiculos."
+    },
+    {
+        "id": 87,
+        "name": "Mustang Hatchback Preto",
+        "brand": "Ford",
+        "category": "Veiculos",
+        "price": 35000.0,
+        "description": "Ford Mustang Hatchback Preto em Veiculos."
+    },
+    {
+        "id": 88,
+        "name": "Camaro Hatchback Preto",
+        "brand": "Chevrolet",
+        "category": "Veiculos",
+        "price": 40000.0,
+        "description": "Chevrolet Camaro Hatchback Preto em Veiculos."
+    },
+    {
+        "id": 89,
+        "name": "3 Series Hatchback Preto",
+        "brand": "BMW",
+        "category": "Veiculos",
+        "price": 45000.0,
+        "description": "BMW 3 Series Hatchback Preto em Veiculos."
+    },
+    {
+        "id": 90,
+        "name": "C-Class Hatchback Preto",
+        "brand": "Mercedes-Benz",
+        "category": "Veiculos",
+        "price": 50000.0,
+        "description": "Mercedes-Benz C-Class Hatchback Preto em Veiculos."
+    },
+    {
+        "id": 91,
+        "name": "A4 Hatchback Preto",
+        "brand": "Audi",
+        "category": "Veiculos",
+        "price": 55000.0,
+        "description": "Audi A4 Hatchback Preto em Veiculos."
+    },
+    {
+        "id": 92,
+        "name": "Corolla Coupe Laranja",
+        "brand": "Toyota",
+        "category": "Veiculos",
+        "price": 20000.0,
+        "description": "Toyota Corolla Coupe Laranja em Veiculos."
+    },
+    {
+        "id": 93,
+        "name": "Civic Coupe Laranja",
+        "brand": "Honda",
+        "category": "Veiculos",
+        "price": 22000.0,
+        "description": "Honda Civic Coupe Laranja em Veiculos."
+    },
+    {
+        "id": 94,
+        "name": "Mustang Coupe Laranja",
+        "brand": "Ford",
+        "category": "Veiculos",
+        "price": 35000.0,
+        "description": "Ford Mustang Coupe Laranja em Veiculos."
+    },
+    {
+        "id": 95,
+        "name": "Camaro Coupe Laranja",
+        "brand": "Chevrolet",
+        "category": "Veiculos",
+        "price": 40000.0,
+        "description": "Chevrolet Camaro Coupe Laranja em Veiculos."
+    },
+    {
+        "id": 96,
+        "name": "3 Series Coupe Laranja",
+        "brand": "BMW",
+        "category": "Veiculos",
+        "price": 45000.0,
+        "description": "BMW 3 Series Coupe Laranja em Veiculos."
+    },
+    {
+        "id": 97,
+        "name": "C-Class Coupe Laranja",
+        "brand": "Mercedes-Benz",
+        "category": "Veiculos",
+        "price": 50000.0,
+        "description": "Mercedes-Benz C-Class Coupe Laranja em Veiculos."
+    },
+    {
+        "id": 98,
+        "name": "A4 Coupe Laranja",
+        "brand": "Audi",
+        "category": "Veiculos",
+        "price": 55000.0,
+        "description": "Audi A4 Coupe Laranja em Veiculos."
+    },
+    {
+        "id": 99,
+        "name": "Corolla Convertible Cinza",
+        "brand": "Toyota",
+        "category": "Veiculos",
+        "price": 20000.0,
+        "description": "Toyota Corolla Convertible Cinza em Veiculos."
+    },
+    {
+        "id": 100,
+        "name": "Civic Convertible Cinza",
+        "brand": "Honda",
+        "category": "Veiculos",
+        "price": 22000.0,
+        "description": "Honda Civic Convertible Cinza em Veiculos."
+    },
+    {
+        "id": 101,
+        "name": "Mustang Convertible Cinza",
+        "brand": "Ford",
+        "category": "Veiculos",
+        "price": 35000.0,
+        "description": "Ford Mustang Convertible Cinza em Veiculos."
+    },
+    {
+        "id": 102,
+        "name": "Camaro Convertible Cinza",
+        "brand": "Chevrolet",
+        "category": "Veiculos",
+        "price": 40000.0,
+        "description": "Chevrolet Camaro Convertible Cinza em Veiculos."
+    },
+    {
+        "id": 103,
+        "name": "3 Series Convertible Cinza",
+        "brand": "BMW",
+        "category": "Veiculos",
+        "price": 45000.0,
+        "description": "BMW 3 Series Convertible Cinza em Veiculos."
+    },
+    {
+        "id": 104,
+        "name": "C-Class Convertible Cinza",
+        "brand": "Mercedes-Benz",
+        "category": "Veiculos",
+        "price": 50000.0,
+        "description": "Mercedes-Benz C-Class Convertible Cinza em Veiculos."
+    },
+    {
+        "id": 105,
+        "name": "A4 Convertible Cinza",
+        "brand": "Audi",
+        "category": "Veiculos",
+        "price": 55000.0,
+        "description": "Audi A4 Convertible Cinza em Veiculos."
+    },
+    {
+        "id": 106,
+        "name": "Refrigerador Branco",
+        "brand": "Samsung",
+        "category": "Electrodomésticos",
+        "price": 800.0,
+        "description": "Samsung Refrigerador Branco em Electrodomésticos."
+    },
+    {
+        "id": 107,
+        "name": "Lava-Louça Branco",
+        "brand": "LG",
+        "category": "Electrodomésticos",
+        "price": 600.0,
+        "description": "LG Lava-Louça Branco em Electrodomésticos."
+    },
+    {
+        "id": 108,
+        "name": "Fogão Branco",
+        "brand": "Whirlpool",
+        "category": "Electrodomésticos",
+        "price": 400.0,
+        "description": "Whirlpool Fogão Branco em Electrodomésticos."
+    },
+    {
+        "id": 109,
+        "name": "Micro-ondas Branco",
+        "brand": "Bosch",
+        "category": "Electrodomésticos",
+        "price": 300.0,
+        "description": "Bosch Micro-ondas Branco em Electrodomésticos."
+    },
+    {
+        "id": 110,
+        "name": "Liquidificador Branco",
+        "brand": "KitchenAid",
+        "category": "Electrodomésticos",
+        "price": 200.0,
+        "description": "KitchenAid Liquidificador Branco em Electrodomésticos."
+    },
+    {
+        "id": 111,
+        "name": "Aspirador Branco",
+        "brand": "Dyson",
+        "category": "Electrodomésticos",
+        "price": 500.0,
+        "description": "Dyson Aspirador Branco em Electrodomésticos."
+    },
+    {
+        "id": 112,
+        "name": "Cafeteira Branco",
+        "brand": "Philips",
+        "category": "Electrodomésticos",
+        "price": 150.0,
+        "description": "Philips Cafeteira Branco em Electrodomésticos."
+    },
+    {
+        "id": 113,
+        "name": "Refrigerador Preto",
+        "brand": "Samsung",
+        "category": "Electrodomésticos",
+        "price": 800.0,
+        "description": "Samsung Refrigerador Preto em Electrodomésticos."
+    },
+    {
+        "id": 114,
+        "name": "Lava-Louça Preto",
+        "brand": "LG",
+        "category": "Electrodomésticos",
+        "price": 600.0,
+        "description": "LG Lava-Louça Preto em Electrodomésticos."
+    },
+    {
+        "id": 115,
+        "name": "Fogão Preto",
+        "brand": "Whirlpool",
+        "category": "Electrodomésticos",
+        "price": 400.0,
+        "description": "Whirlpool Fogão Preto em Electrodomésticos."
+    },
+    {
+        "id": 116,
+        "name": "Micro-ondas Preto",
+        "brand": "Bosch",
+        "category": "Electrodomésticos",
+        "price": 300.0,
+        "description": "Bosch Micro-ondas Preto em Electrodomésticos."
+    },
+    {
+        "id": 117,
+        "name": "Liquidificador Preto",
+        "brand": "KitchenAid",
+        "category": "Electrodomésticos",
+        "price": 200.0,
+        "description": "KitchenAid Liquidificador Preto em Electrodomésticos."
+    },
+    {
+        "id": 118,
+        "name": "Aspirador Preto",
+        "brand": "Dyson",
+        "category": "Electrodomésticos",
+        "price": 500.0,
+        "description": "Dyson Aspirador Preto em Electrodomésticos."
+    },
+    {
+        "id": 119,
+        "name": "Cafeteira Preto",
+        "brand": "Philips",
+        "category": "Electrodomésticos",
+        "price": 150.0,
+        "description": "Philips Cafeteira Preto em Electrodomésticos."
+    },
+    {
+        "id": 120,
+        "name": "Refrigerador Cinza",
+        "brand": "Samsung",
+        "category": "Electrodomésticos",
+        "price": 800.0,
+        "description": "Samsung Refrigerador Cinza em Electrodomésticos."
+    },
+    {
+        "id": 121,
+        "name": "Lava-Louça Cinza",
+        "brand": "LG",
+        "category": "Electrodomésticos",
+        "price": 600.0,
+        "description": "LG Lava-Louça Cinza em Electrodomésticos."
+    },
+    {
+        "id": 122,
+        "name": "Fogão Cinza",
+        "brand": "Whirlpool",
+        "category": "Electrodomésticos",
+        "price": 400.0,
+        "description": "Whirlpool Fogão Cinza em Electrodomésticos."
+    },
+    {
+        "id": 123,
+        "name": "Micro-ondas Cinza",
+        "brand": "Bosch",
+        "category": "Electrodomésticos",
+        "price": 300.0,
+        "description": "Bosch Micro-ondas Cinza em Electrodomésticos."
+    },
+    {
+        "id": 124,
+        "name": "Liquidificador Cinza",
+        "brand": "KitchenAid",
+        "category": "Electrodomésticos",
+        "price": 200.0,
+        "description": "KitchenAid Liquidificador Cinza em Electrodomésticos."
+    },
+    {
+        "id": 125,
+        "name": "Aspirador Cinza",
+        "brand": "Dyson",
+        "category": "Electrodomésticos",
+        "price": 500.0,
+        "description": "Dyson Aspirador Cinza em Electrodomésticos."
+    },
+    {
+        "id": 126,
+        "name": "Cafeteira Cinza",
+        "brand": "Philips",
+        "category": "Electrodomésticos",
+        "price": 150.0,
+        "description": "Philips Cafeteira Cinza em Electrodomésticos."
+    },
+    {
+        "id": 127,
+        "name": "Refrigerador Prata",
+        "brand": "Samsung",
+        "category": "Electrodomésticos",
+        "price": 800.0,
+        "description": "Samsung Refrigerador Prata em Electrodomésticos."
+    },
+    {
+        "id": 128,
+        "name": "Lava-Louça Prata",
+        "brand": "LG",
+        "category": "Electrodomésticos",
+        "price": 600.0,
+        "description": "LG Lava-Louça Prata em Electrodomésticos."
+    },
+    {
+        "id": 129,
+        "name": "Fogão Prata",
+        "brand": "Whirlpool",
+        "category": "Electrodomésticos",
+        "price": 400.0,
+        "description": "Whirlpool Fogão Prata em Electrodomésticos."
+    },
+    {
+        "id": 130,
+        "name": "Micro-ondas Prata",
+        "brand": "Bosch",
+        "category": "Electrodomésticos",
+        "price": 300.0,
+        "description": "Bosch Micro-ondas Prata em Electrodomésticos."
+    },
+    {
+        "id": 131,
+        "name": "Liquidificador Prata",
+        "brand": "KitchenAid",
+        "category": "Electrodomésticos",
+        "price": 200.0,
+        "description": "KitchenAid Liquidificador Prata em Electrodomésticos."
+    },
+    {
+        "id": 132,
+        "name": "Aspirador Prata",
+        "brand": "Dyson",
+        "category": "Electrodomésticos",
+        "price": 500.0,
+        "description": "Dyson Aspirador Prata em Electrodomésticos."
+    },
+    {
+        "id": 133,
+        "name": "Cafeteira Prata",
+        "brand": "Philips",
+        "category": "Electrodomésticos",
+        "price": 150.0,
+        "description": "Philips Cafeteira Prata em Electrodomésticos."
+    },
+    {
+        "id": 134,
+        "name": "Refrigerador Vermelho",
+        "brand": "Samsung",
+        "category": "Electrodomésticos",
+        "price": 800.0,
+        "description": "Samsung Refrigerador Vermelho em Electrodomésticos."
+    },
+    {
+        "id": 135,
+        "name": "Lava-Louça Vermelho",
+        "brand": "LG",
+        "category": "Electrodomésticos",
+        "price": 600.0,
+        "description": "LG Lava-Louça Vermelho em Electrodomésticos."
+    },
+    {
+        "id": 136,
+        "name": "Fogão Vermelho",
+        "brand": "Whirlpool",
+        "category": "Electrodomésticos",
+        "price": 400.0,
+        "description": "Whirlpool Fogão Vermelho em Electrodomésticos."
+    },
+    {
+        "id": 137,
+        "name": "Micro-ondas Vermelho",
+        "brand": "Bosch",
+        "category": "Electrodomésticos",
+        "price": 300.0,
+        "description": "Bosch Micro-ondas Vermelho em Electrodomésticos."
+    },
+    {
+        "id": 138,
+        "name": "Liquidificador Vermelho",
+        "brand": "KitchenAid",
+        "category": "Electrodomésticos",
+        "price": 200.0,
+        "description": "KitchenAid Liquidificador Vermelho em Electrodomésticos."
+    },
+    {
+        "id": 139,
+        "name": "Aspirador Vermelho",
+        "brand": "Dyson",
+        "category": "Electrodomésticos",
+        "price": 500.0,
+        "description": "Dyson Aspirador Vermelho em Electrodomésticos."
+    },
+    {
+        "id": 140,
+        "name": "Cafeteira Vermelho",
+        "brand": "Philips",
+        "category": "Electrodomésticos",
+        "price": 150.0,
+        "description": "Philips Cafeteira Vermelho em Electrodomésticos."
+    },
+    {
+        "id": 141,
+        "name": "Python Fluente Capa Mole PT",
+        "brand": "O'Reilly",
+        "category": "Livros",
+        "price": 45.0,
+        "description": "O'Reilly Python Fluente Capa Mole PT em Livros."
+    },
+    {
+        "id": 142,
+        "name": "Introdução aos Algoritmos Capa Mole PT",
+        "brand": "Pearson",
+        "category": "Livros",
+        "price": 55.0,
+        "description": "Pearson Introdução aos Algoritmos Capa Mole PT em Livros."
+    },
+    {
+        "id": 143,
+        "name": "História de Portugal Capa Mole PT",
+        "brand": "Penguin",
+        "category": "Livros",
+        "price": 24.0,
+        "description": "Penguin História de Portugal Capa Mole PT em Livros."
+    },
+    {
+        "id": 144,
+        "name": "Gramática Essencial Capa Mole PT",
+        "brand": "Porto Editora",
+        "category": "Livros",
+        "price": 18.0,
+        "description": "Porto Editora Gramática Essencial Capa Mole PT em Livros."
+    },
+    {
+        "id": 145,
+        "name": "Engenharia de Software Capa Mole PT",
+        "brand": "McGraw Hill",
+        "category": "Livros",
+        "price": 49.0,
+        "description": "McGraw Hill Engenharia de Software Capa Mole PT em Livros."
+    },
+    {
+        "id": 146,
+        "name": "Sistemas Distribuídos Capa Mole PT",
+        "brand": "Manning",
+        "category": "Livros",
+        "price": 52.0,
+        "description": "Manning Sistemas Distribuídos Capa Mole PT em Livros."
+    },
+    {
+        "id": 147,
+        "name": "Contos Clássicos Capa Mole PT",
+        "brand": "Leya",
+        "category": "Livros",
+        "price": 16.0,
+        "description": "Leya Contos Clássicos Capa Mole PT em Livros."
+    },
+    {
+        "id": 148,
+        "name": "Python Fluente Capa Dura PT",
+        "brand": "O'Reilly",
+        "category": "Livros",
+        "price": 45.0,
+        "description": "O'Reilly Python Fluente Capa Dura PT em Livros."
+    },
+    {
+        "id": 149,
+        "name": "Introdução aos Algoritmos Capa Dura PT",
+        "brand": "Pearson",
+        "category": "Livros",
+        "price": 55.0,
+        "description": "Pearson Introdução aos Algoritmos Capa Dura PT em Livros."
+    },
+    {
+        "id": 150,
+        "name": "História de Portugal Capa Dura PT",
+        "brand": "Penguin",
+        "category": "Livros",
+        "price": 24.0,
+        "description": "Penguin História de Portugal Capa Dura PT em Livros."
+    },
+    {
+        "id": 151,
+        "name": "Gramática Essencial Capa Dura PT",
+        "brand": "Porto Editora",
+        "category": "Livros",
+        "price": 18.0,
+        "description": "Porto Editora Gramática Essencial Capa Dura PT em Livros."
+    },
+    {
+        "id": 152,
+        "name": "Engenharia de Software Capa Dura PT",
+        "brand": "McGraw Hill",
+        "category": "Livros",
+        "price": 49.0,
+        "description": "McGraw Hill Engenharia de Software Capa Dura PT em Livros."
+    },
+    {
+        "id": 153,
+        "name": "Sistemas Distribuídos Capa Dura PT",
+        "brand": "Manning",
+        "category": "Livros",
+        "price": 52.0,
+        "description": "Manning Sistemas Distribuídos Capa Dura PT em Livros."
+    },
+    {
+        "id": 154,
+        "name": "Contos Clássicos Capa Dura PT",
+        "brand": "Leya",
+        "category": "Livros",
+        "price": 16.0,
+        "description": "Leya Contos Clássicos Capa Dura PT em Livros."
+    },
+    {
+        "id": 155,
+        "name": "Python Fluente Edição Bolso PT",
+        "brand": "O'Reilly",
+        "category": "Livros",
+        "price": 45.0,
+        "description": "O'Reilly Python Fluente Edição Bolso PT em Livros."
+    },
+    {
+        "id": 156,
+        "name": "Introdução aos Algoritmos Edição Bolso PT",
+        "brand": "Pearson",
+        "category": "Livros",
+        "price": 55.0,
+        "description": "Pearson Introdução aos Algoritmos Edição Bolso PT em Livros."
+    },
+    {
+        "id": 157,
+        "name": "História de Portugal Edição Bolso PT",
+        "brand": "Penguin",
+        "category": "Livros",
+        "price": 24.0,
+        "description": "Penguin História de Portugal Edição Bolso PT em Livros."
+    },
+    {
+        "id": 158,
+        "name": "Gramática Essencial Edição Bolso PT",
+        "brand": "Porto Editora",
+        "category": "Livros",
+        "price": 18.0,
+        "description": "Porto Editora Gramática Essencial Edição Bolso PT em Livros."
+    },
+    {
+        "id": 159,
+        "name": "Engenharia de Software Edição Bolso PT",
+        "brand": "McGraw Hill",
+        "category": "Livros",
+        "price": 49.0,
+        "description": "McGraw Hill Engenharia de Software Edição Bolso PT em Livros."
+    },
+    {
+        "id": 160,
+        "name": "Sistemas Distribuídos Edição Bolso PT",
+        "brand": "Manning",
+        "category": "Livros",
+        "price": 52.0,
+        "description": "Manning Sistemas Distribuídos Edição Bolso PT em Livros."
+    },
+    {
+        "id": 161,
+        "name": "Contos Clássicos Edição Bolso PT",
+        "brand": "Leya",
+        "category": "Livros",
+        "price": 16.0,
+        "description": "Leya Contos Clássicos Edição Bolso PT em Livros."
+    },
+    {
+        "id": 162,
+        "name": "Python Fluente Capa Mole EN",
+        "brand": "O'Reilly",
+        "category": "Livros",
+        "price": 45.0,
+        "description": "O'Reilly Python Fluente Capa Mole EN em Livros."
+    },
+    {
+        "id": 163,
+        "name": "Introdução aos Algoritmos Capa Mole EN",
+        "brand": "Pearson",
+        "category": "Livros",
+        "price": 55.0,
+        "description": "Pearson Introdução aos Algoritmos Capa Mole EN em Livros."
+    },
+    {
+        "id": 164,
+        "name": "História de Portugal Capa Mole EN",
+        "brand": "Penguin",
+        "category": "Livros",
+        "price": 24.0,
+        "description": "Penguin História de Portugal Capa Mole EN em Livros."
+    },
+    {
+        "id": 165,
+        "name": "Gramática Essencial Capa Mole EN",
+        "brand": "Porto Editora",
+        "category": "Livros",
+        "price": 18.0,
+        "description": "Porto Editora Gramática Essencial Capa Mole EN em Livros."
+    },
+    {
+        "id": 166,
+        "name": "Engenharia de Software Capa Mole EN",
+        "brand": "McGraw Hill",
+        "category": "Livros",
+        "price": 49.0,
+        "description": "McGraw Hill Engenharia de Software Capa Mole EN em Livros."
+    },
+    {
+        "id": 167,
+        "name": "Sistemas Distribuídos Capa Mole EN",
+        "brand": "Manning",
+        "category": "Livros",
+        "price": 52.0,
+        "description": "Manning Sistemas Distribuídos Capa Mole EN em Livros."
+    },
+    {
+        "id": 168,
+        "name": "Contos Clássicos Capa Mole EN",
+        "brand": "Leya",
+        "category": "Livros",
+        "price": 16.0,
+        "description": "Leya Contos Clássicos Capa Mole EN em Livros."
+    },
+    {
+        "id": 169,
+        "name": "Python Fluente Edição Universitária",
+        "brand": "O'Reilly",
+        "category": "Livros",
+        "price": 45.0,
+        "description": "O'Reilly Python Fluente Edição Universitária em Livros."
+    },
+    {
+        "id": 170,
+        "name": "Introdução aos Algoritmos Edição Universitária",
+        "brand": "Pearson",
+        "category": "Livros",
+        "price": 55.0,
+        "description": "Pearson Introdução aos Algoritmos Edição Universitária em Livros."
+    },
+    {
+        "id": 171,
+        "name": "História de Portugal Edição Universitária",
+        "brand": "Penguin",
+        "category": "Livros",
+        "price": 24.0,
+        "description": "Penguin História de Portugal Edição Universitária em Livros."
+    },
+    {
+        "id": 172,
+        "name": "Gramática Essencial Edição Universitária",
+        "brand": "Porto Editora",
+        "category": "Livros",
+        "price": 18.0,
+        "description": "Porto Editora Gramática Essencial Edição Universitária em Livros."
+    },
+    {
+        "id": 173,
+        "name": "Engenharia de Software Edição Universitária",
+        "brand": "McGraw Hill",
+        "category": "Livros",
+        "price": 49.0,
+        "description": "McGraw Hill Engenharia de Software Edição Universitária em Livros."
+    },
+    {
+        "id": 174,
+        "name": "Sistemas Distribuídos Edição Universitária",
+        "brand": "Manning",
+        "category": "Livros",
+        "price": 52.0,
+        "description": "Manning Sistemas Distribuídos Edição Universitária em Livros."
+    },
+    {
+        "id": 175,
+        "name": "Contos Clássicos Edição Universitária",
+        "brand": "Leya",
+        "category": "Livros",
+        "price": 16.0,
+        "description": "Leya Contos Clássicos Edição Universitária em Livros."
+    },
+    {
+        "id": 176,
+        "name": "Tênis Air Max P",
+        "brand": "Nike",
+        "category": "Moda",
+        "price": 120.0,
+        "description": "Nike Tênis Air Max P em Moda."
+    },
+    {
+        "id": 177,
+        "name": "Jaqueta Windbreaker P",
+        "brand": "Adidas",
+        "category": "Moda",
+        "price": 80.0,
+        "description": "Adidas Jaqueta Windbreaker P em Moda."
+    },
+    {
+        "id": 178,
+        "name": "Vestido Floral P",
+        "brand": "Zara",
+        "category": "Moda",
+        "price": 60.0,
+        "description": "Zara Vestido Floral P em Moda."
+    },
+    {
+        "id": 179,
+        "name": "Camiseta Básica P",
+        "brand": "H&M",
+        "category": "Moda",
+        "price": 20.0,
+        "description": "H&M Camiseta Básica P em Moda."
+    },
+    {
+        "id": 180,
+        "name": "Calça Jeans P",
+        "brand": "Levi's",
+        "category": "Moda",
+        "price": 70.0,
+        "description": "Levi's Calça Jeans P em Moda."
+    },
+    {
+        "id": 181,
+        "name": "Bolsa de Couro P",
+        "brand": "Gucci",
+        "category": "Moda",
+        "price": 1500.0,
+        "description": "Gucci Bolsa de Couro P em Moda."
+    },
+    {
+        "id": 182,
+        "name": "Óculos de Sol P",
+        "brand": "Prada",
+        "category": "Moda",
+        "price": 400.0,
+        "description": "Prada Óculos de Sol P em Moda."
+    },
+    {
+        "id": 183,
+        "name": "Tênis Air Max M",
+        "brand": "Nike",
+        "category": "Moda",
+        "price": 120.0,
+        "description": "Nike Tênis Air Max M em Moda."
+    },
+    {
+        "id": 184,
+        "name": "Jaqueta Windbreaker M",
+        "brand": "Adidas",
+        "category": "Moda",
+        "price": 80.0,
+        "description": "Adidas Jaqueta Windbreaker M em Moda."
+    },
+    {
+        "id": 185,
+        "name": "Vestido Floral M",
+        "brand": "Zara",
+        "category": "Moda",
+        "price": 60.0,
+        "description": "Zara Vestido Floral M em Moda."
+    },
+    {
+        "id": 186,
+        "name": "Camiseta Básica M",
+        "brand": "H&M",
+        "category": "Moda",
+        "price": 20.0,
+        "description": "H&M Camiseta Básica M em Moda."
+    },
+    {
+        "id": 187,
+        "name": "Calça Jeans M",
+        "brand": "Levi's",
+        "category": "Moda",
+        "price": 70.0,
+        "description": "Levi's Calça Jeans M em Moda."
+    },
+    {
+        "id": 188,
+        "name": "Bolsa de Couro M",
+        "brand": "Gucci",
+        "category": "Moda",
+        "price": 1500.0,
+        "description": "Gucci Bolsa de Couro M em Moda."
+    },
+    {
+        "id": 189,
+        "name": "Óculos de Sol M",
+        "brand": "Prada",
+        "category": "Moda",
+        "price": 400.0,
+        "description": "Prada Óculos de Sol M em Moda."
+    },
+    {
+        "id": 190,
+        "name": "Tênis Air Max G",
+        "brand": "Nike",
+        "category": "Moda",
+        "price": 120.0,
+        "description": "Nike Tênis Air Max G em Moda."
+    },
+    {
+        "id": 191,
+        "name": "Jaqueta Windbreaker G",
+        "brand": "Adidas",
+        "category": "Moda",
+        "price": 80.0,
+        "description": "Adidas Jaqueta Windbreaker G em Moda."
+    },
+    {
+        "id": 192,
+        "name": "Vestido Floral G",
+        "brand": "Zara",
+        "category": "Moda",
+        "price": 60.0,
+        "description": "Zara Vestido Floral G em Moda."
+    },
+    {
+        "id": 193,
+        "name": "Camiseta Básica G",
+        "brand": "H&M",
+        "category": "Moda",
+        "price": 20.0,
+        "description": "H&M Camiseta Básica G em Moda."
+    },
+    {
+        "id": 194,
+        "name": "Calça Jeans G",
+        "brand": "Levi's",
+        "category": "Moda",
+        "price": 70.0,
+        "description": "Levi's Calça Jeans G em Moda."
+    },
+    {
+        "id": 195,
+        "name": "Bolsa de Couro G",
+        "brand": "Gucci",
+        "category": "Moda",
+        "price": 1500.0,
+        "description": "Gucci Bolsa de Couro G em Moda."
+    },
+    {
+        "id": 196,
+        "name": "Óculos de Sol G",
+        "brand": "Prada",
+        "category": "Moda",
+        "price": 400.0,
+        "description": "Prada Óculos de Sol G em Moda."
+    },
+    {
+        "id": 197,
+        "name": "Tênis Air Max GG",
+        "brand": "Nike",
+        "category": "Moda",
+        "price": 120.0,
+        "description": "Nike Tênis Air Max GG em Moda."
+    },
+    {
+        "id": 198,
+        "name": "Jaqueta Windbreaker GG",
+        "brand": "Adidas",
+        "category": "Moda",
+        "price": 80.0,
+        "description": "Adidas Jaqueta Windbreaker GG em Moda."
+    },
+    {
+        "id": 199,
+        "name": "Vestido Floral GG",
+        "brand": "Zara",
+        "category": "Moda",
+        "price": 60.0,
+        "description": "Zara Vestido Floral GG em Moda."
+    },
+    {
+        "id": 200,
+        "name": "Camiseta Básica GG",
+        "brand": "H&M",
+        "category": "Moda",
+        "price": 20.0,
+        "description": "H&M Camiseta Básica GG em Moda."
+    },
+    {
+        "id": 201,
+        "name": "Calça Jeans GG",
+        "brand": "Levi's",
+        "category": "Moda",
+        "price": 70.0,
+        "description": "Levi's Calça Jeans GG em Moda."
+    },
+    {
+        "id": 202,
+        "name": "Bolsa de Couro GG",
+        "brand": "Gucci",
+        "category": "Moda",
+        "price": 1500.0,
+        "description": "Gucci Bolsa de Couro GG em Moda."
+    },
+    {
+        "id": 203,
+        "name": "Óculos de Sol GG",
+        "brand": "Prada",
+        "category": "Moda",
+        "price": 400.0,
+        "description": "Prada Óculos de Sol GG em Moda."
+    },
+    {
+        "id": 204,
+        "name": "Tênis Air Max XG",
+        "brand": "Nike",
+        "category": "Moda",
+        "price": 120.0,
+        "description": "Nike Tênis Air Max XG em Moda."
+    },
+    {
+        "id": 205,
+        "name": "Jaqueta Windbreaker XG",
+        "brand": "Adidas",
+        "category": "Moda",
+        "price": 80.0,
+        "description": "Adidas Jaqueta Windbreaker XG em Moda."
+    },
+    {
+        "id": 206,
+        "name": "Vestido Floral XG",
+        "brand": "Zara",
+        "category": "Moda",
+        "price": 60.0,
+        "description": "Zara Vestido Floral XG em Moda."
+    },
+    {
+        "id": 207,
+        "name": "Camiseta Básica XG",
+        "brand": "H&M",
+        "category": "Moda",
+        "price": 20.0,
+        "description": "H&M Camiseta Básica XG em Moda."
+    },
+    {
+        "id": 208,
+        "name": "Calça Jeans XG",
+        "brand": "Levi's",
+        "category": "Moda",
+        "price": 70.0,
+        "description": "Levi's Calça Jeans XG em Moda."
+    },
+    {
+        "id": 209,
+        "name": "Bolsa de Couro XG",
+        "brand": "Gucci",
+        "category": "Moda",
+        "price": 1500.0,
+        "description": "Gucci Bolsa de Couro XG em Moda."
+    },
+    {
+        "id": 210,
+        "name": "Óculos de Sol XG",
+        "brand": "Prada",
+        "category": "Moda",
+        "price": 400.0,
+        "description": "Prada Óculos de Sol XG em Moda."
+    }
+]
