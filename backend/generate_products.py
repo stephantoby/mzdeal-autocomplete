@@ -1,15 +1,6 @@
 import json
 from pathlib import Path
 
-product = {
-    "id": 1,
-    "name": "Wireless Mouse",
-    "brand": "Logitech",
-    "category": "Informática",
-    "price": 29.99,
-    "description": "A high precision wireless mouse with long battery life and RGB lighting."
-}
-
 categories = ["Informática", "Telemóveis", "Veiculos", "Electrodomésticos", "Livros", "Moda"]
 
 catalog_map= {
